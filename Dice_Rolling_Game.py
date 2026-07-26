@@ -12,5 +12,5 @@ while True:
         print("Thanks for playing!")
         break
     else:
-        print("Invalide Choice!")
+        print("Invalid Choice!")
      
